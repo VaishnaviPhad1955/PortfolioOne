@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaishnavi Phad portfolio</title>
+<meta name="claude:search" content="One-page personal portfolio website of a final-year computer engineering student. It lists her education, technical skills, a database-operations traineeship, five software and machine-learning projects, achievements and contact links. Clean, light and dark themed single page with a project grid; similar to a developer or student resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: narrow left-aligned column, hero with name, then ruled sections; one teal accent on cool neutrals */
+:root{
+  --bg:#f5f7fa; --surface:#ffffff; --ink:#101a2b; --muted:#56637a; --line:#dbe2ec;
+  --accent:#0b7a75; --accent-ink:#ffffff; --chip:#e6eef5;
+  --display:"Bricolage Grotesque",Georgia,serif; --body:"Manrope",system-ui,Segoe UI,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1320; --surface:#131d2e; --ink:#e8eef7; --muted:#9aa8bf; --line:#25324a; --accent:#3fd0c4; --accent-ink:#06201e; --chip:#1a2740; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0c1320; --surface:#131d2e; --ink:#e8eef7; --muted:#9aa8bf; --line:#25324a; --accent:#3fd0c4; --accent-ink:#06201e; --chip:#1a2740; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.nav b{font-family:var(--display);font-size:18px}
+.nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto}
+.nav a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+.nav a:hover{color:var(--ink)}
+@media (max-width:560px){.nav b{display:none}}
+</style>
+<header class="nav"><div class="wrap">
+  <b>Vaishnavi Phad</b>
+  <nav aria-label="Sections"><ul>
+    <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+</div></header>
+
+<style>
+.hero{padding:56px 0 40px}
+.hero small{display:block;color:var(--accent);font-weight:700;letter-spacing:.04em;margin-bottom:10px}
+.hero h1{font-size:clamp(40px,8vw,76px);line-height:1.02;font-weight:800;letter-spacing:-.02em}
+.hero p{max-width:60ch;color:var(--muted);font-size:18px;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:34px}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.fact span{display:block;color:var(--muted);font-size:13px}
+.fact b{font-family:var(--display);font-size:22px}
+</style>
+<section class="hero"><div class="wrap">
+  <small>Computer Engineering student, Pune</small>
+  <h1>Vaishnavi Laxman Phad</h1>
+  <p>Final-year B.Tech student who builds machine-learning models and full-stack web applications, and has worked on SQL Server data validation during a database migration at DHL.</p>
+  <div class="btns">
+    <a class="btn main" href="https://github.com/Vaishnavi1955">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/vaishnavi-phad">LinkedIn</a>
+    <a class="btn" href="#contact">Contact</a>
+  </div>
+  <div class="facts">
+    <div class="fact"><span>CGPA, B.Tech</span><b>8.13 / 10</b></div>
+    <div class="fact"><span>Land-use classifier accuracy</span><b>96.73%</b></div>
+    <div class="fact"><span>Graduating</span><b>2027</b></div>
+    <div class="fact"><span>Hackathon</span><b>IEEE Tech Sangam finalist</b></div>
+  </div>
+</div></section>
+
+<style>
+section.s{padding:36px 0;border-top:1px solid var(--line)}
+.s h2{font-size:28px;margin-bottom:18px;letter-spacing:-.01em}
+.s p{max-width:70ch;margin:0 0 12px}
+</style>
+<section class="s" id="about"><div class="wrap">
+  <h2>About me</h2>
+  <p>I am a final-year B.Tech Computer Engineering student at MIT Academy of Engineering, Alandi, Pune. I like turning data and ideas into working systems: deep-learning models for image data, and web applications that people can open in a browser.</p>
+  <p>My experience covers Python and TensorFlow projects, a team-built cloud deployment using Docker, GitHub Actions and AWS, and a traineeship in database operations at DHL. I am looking for internships where I can apply Python, SQL and analytical skills to practical engineering problems.</p>
+</div></section>
+
+<style>
+.skillgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.skillbox{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.skillbox h3{font-size:16px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--chip);border-radius:999px;padding:3px 11px;font-size:13.5px;font-weight:500}
+</style>
+<section class="s" id="skills"><div class="wrap">
+  <h2>Technical skills</h2>
+  <div class="skillgrid">
+    <div class="skillbox"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">C++</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span></div></div>
+    <div class="skillbox"><h3>Data and databases</h3><div class="chips"><span class="chip">SQL</span><span class="chip">SQL Server</span><span class="chip">PostgreSQL</span><span class="chip">MySQL</span><span class="chip">Data validation</span></div></div>
+    <div class="skillbox"><h3>Machine learning</h3><div class="chips"><span class="chip">TensorFlow</span><span class="chip">Scikit-learn</span><span class="chip">OpenCV</span><span class="chip">CNN</span><span class="chip">LSTM</span><span class="chip">Autoencoders</span><span class="chip">VAE</span><span class="chip">GAN</span><span class="chip">Diffusion models</span></div></div>
+    <div class="skillbox"><h3>Web development</h3><div class="chips"><span class="chip">React.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Flask</span><span class="chip">Django REST</span><span class="chip">Angular</span><span class="chip">REST APIs</span></div></div>
+    <div class="skillbox"><h3>Cloud and DevOps</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Docker Compose</span><span class="chip">GitHub Actions</span><span class="chip">AWS EC2</span><span class="chip">Nginx</span><span class="chip">Redis</span></div></div>
+    <div class="skillbox"><h3>Tools</h3><div class="chips"><span class="chip">Git and GitHub</span><span class="chip">Postman</span><span class="chip">VS Code</span><span class="chip">LaTeX</span></div></div>
+  </div>
+</div></section>
+
+<style>
+.job{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;padding:18px 20px}
+.job h3{font-size:20px}
+.job .meta{color:var(--muted);font-size:14px;margin:4px 0 10px}
+.job ul{margin:0;padding-left:20px}.job li{margin:5px 0}
+</style>
+<section class="s" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Project Trainee, Database Operations, DHL Logistics</h3>
+    <div class="meta">June to August 2026 &middot; <a href="https://drive.google.com/file/d/1a-kFBQ5XhHAbjyVcdSvKrQ0_r4m3TmjD/view?usp=sharing">View certificate</a></div>
+    <ul>
+      <li>Supported an enterprise SQL Server database migration between source and target environments.</li>
+      <li>Ran SQL queries to compare and validate data, and checked consistency to find missing records and discrepancies.</li>
+      <li>Helped migrate SQL Server Agent jobs by reviewing configurations, exporting jobs and verifying scheduled execution.</li>
+      <li>Investigated migration issues with query results, including IIS application hosting (application pools, site bindings).</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.proj h3{font-size:19px}
+.proj .stack{color:var(--accent);font-size:13.5px;font-weight:700}
+.proj ul{margin:0;padding-left:18px;font-size:15px}.proj li{margin:4px 0}
+.proj .link{margin-top:auto;font-weight:700;font-size:14.5px}
+</style>
+<section class="s" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="pgrid">
+    <article class="proj">
+      <h3>UrbanGen AI</h3>
+      <div class="stack">Python, Flask, React, TypeScript, TensorFlow</div>
+      <p style="margin:0;font-size:15px">AI platform for sustainable urban planning built on aerial imagery.</p>
+      <ul>
+        <li>ResNet-18 land-use classifier on the AID dataset (10,000 tiles, 30 classes): 96.73% test accuracy, macro F1 0.9659.</li>
+        <li>Denoising autoencoder raised PSNR from 22.57 to 30.70 dB; spatial VAE highlights possible anomalies.</li>
+        <li>GAN and diffusion models for scene generation; estimation module for cooling, stormwater, solar and carbon indicators; interactive 3D digital twin.</li>
+      </ul>
+    </article>
+    <article class="proj">
+      <h3>LearnSphere</h3>
+      <div class="stack">Angular, Django REST, MySQL, Redis, Docker, GitHub Actions, AWS EC2</div>
+      <p style="margin:0;font-size:15px">Cloud-native online learning platform, built by a team of three.</p>
+      <ul>
+        <li>Angular frontend on Nginx, Django REST backend, MySQL database and Redis cache.</li>
+        <li>All services containerized with Docker Compose.</li>
+        <li>GitHub Actions pipeline builds images and publishes them to GitHub Container Registry; deployed on AWS EC2.</li>
+      </ul>
+      <a class="link" href="http://52.63.157.128">Open the live site</a>
+    </article>
+    <article class="proj">
+      <h3>EVidya</h3>
+      <div class="stack">React, Vite, Tailwind, Node.js, Express, Supabase, Cloudinary, Gemini API</div>
+      <p style="margin:0;font-size:15px">Major project: student achievement management with faculty verification, built by a team of four.</p>
+      <ul>
+        <li>Students record achievements and upload evidence; faculty approve or reject with comments.</li>
+        <li>Role-based access for student and faculty, each with a dashboard.</li>
+        <li>Deployed with Vercel (frontend) and Render (backend). Guide: Dr. Kavitha S.</li>
+      </ul>
+    </article>
+    <article class="proj">
+      <h3>AI-Based Autism Screening System</h3>
+      <div class="stack">Python, TensorFlow, OpenCV, Flask</div>
+      <p style="margin:0;font-size:15px">Academic screening-support prototype. It is not a diagnostic tool.</p>
+      <ul>
+        <li>OpenCV preprocessing and a CNN for image features.</li>
+        <li>LSTM model for questionnaire features.</li>
+        <li>Full ML workflow from preprocessing to evaluation, served through Flask.</li>
+      </ul>
+    </article>
+    <article class="proj">
+      <h3>ScholarHub</h3>
+      <div class="stack">React.js, Node.js, Express.js, PostgreSQL, JWT</div>
+      <p style="margin:0;font-size:15px">Scholarship management portal for students.</p>
+      <ul>
+        <li>JWT authentication with role-based access control.</li>
+        <li>Search and filter scholarships by state and education level.</li>
+      </ul>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}.row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.row span small{display:block;color:var(--muted)}
+.ach{margin:0;padding-left:20px}.ach li{margin:8px 0}
+.two h3{font-size:19px;margin-bottom:8px}
+</style>
+<section class="s" id="education"><div class="wrap">
+  <div class="two">
+    <div>
+      <h2>Education</h2>
+      <div class="row"><span>B.Tech, Computer Engineering<small>MIT Academy of Engineering, Alandi, 2024 to 2027</small></span><b>8.13 CGPA</b></div>
+      <div class="row"><span>Diploma, Computer Engineering<small>Government Residential Women's Polytechnic, Latur, 2021 to 2024</small></span><b>91.14%</b></div>
+      <div class="row"><span>SSC<small>Shri Someshwar Kanya Prashala, Ghatnandur, 2021</small></span><b>94.00%</b></div>
+    </div>
+    <div>
+      <h2>Achievements</h2>
+      <ul class="ach">
+        <li>Finalist, IEEE Tech Sangam Hackathon (2025)</li>
+        <li>Silver Medal, Computing Intelligence Olympiad</li>
+        <li>LILA Poonawala Scholarship Holder</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg);margin-top:20px}
+.contact .wrap{padding-top:44px;padding-bottom:44px}
+.contact h2{font-size:32px;margin-bottom:10px}
+.contact p{color:inherit;opacity:.85}
+.contact a{color:var(--bg);font-weight:700}
+.clist{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:14px;font-size:16px}
+footer{padding:18px 0;color:var(--muted);font-size:13px;text-align:center}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Open to internships in data, machine learning and software development.</p>
+  <div class="clist">
+    <span>Email: <a href="mailto:phadvaishnavi1905@gmail.com">phadvaishnavi1905@gmail.com</a></span>
+    <span>LinkedIn: <a href="https://www.linkedin.com/in/vaishnavi-phad">linkedin.com/in/vaishnavi-phad</a></span>
+    <span>GitHub: <a href="https://github.com/Vaishnavi1955">github.com/Vaishnavi1955</a></span>
+    <span>Pune, Maharashtra, India</span>
+  </div>
+</div></section>
+<footer>Vaishnavi Laxman Phad &middot; Portfolio 2026</footer>
+</body>
+</html>
